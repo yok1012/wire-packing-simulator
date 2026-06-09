@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.venv_mac/
+
+# Logs (large/generated files)
+log/
+
+# Output images (generated)
+output/
+
+# IDE
+.idea/
+
+# OS
+nul
+Thumbs.db
+.DS_Store
+
+# Test artifacts
+test_output.txt
